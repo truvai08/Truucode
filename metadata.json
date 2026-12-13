@@ -1,0 +1,6 @@
+{
+  "name": "CodeEssentials — All 4,138 Coding Problems",
+  "description": "Free, unlocked LeetCode All Code Essentials study workspace featuring all 4,138 problems, study plans, company filters, daily challenges, and an interactive multi-language code runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
